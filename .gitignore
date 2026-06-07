@@ -1,0 +1,19 @@
+# Dépendances Node
+node_modules/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Éditeurs
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Source maps SCSS
+assets/css/style.css.map
+
+# Logs
+npm-debug.log*
