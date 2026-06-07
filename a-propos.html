@@ -1,0 +1,330 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KRAFT Outillage | À propos</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header>
+    <nav class="navbar navbar-expand-lg custom-navbar fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="assets/img/Logo-KRAFT-white.svg" alt="Logo KRAFT" height="45">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navKRAFT">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navKRAFT">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                    <li class="nav-item dropdown mx-2">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Boutique
+                        </a>
+                        <ul class="dropdown-menu shadow-sm" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="boutique.html">Tout l'outillage</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="electroportatif.html">Électroportatif</a></li>
+                            <li><a class="dropdown-item" href="maconnerie.html">Maçonnerie</a></li>
+                            <li><a class="dropdown-item" href="mesure-tracage.html">Mesure &amp; Traçage</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link active" href="a-propos.html">À propos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+
+                <div class="navbar-nav flex-row">
+                    <a href="panier.html" class="nav-link px-2 cart-icon position-relative">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span class="badge rounded-pill bg-primary compteur-panier">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+<main>
+    <!-- SECTION 1 : HEADER DE LA PAGE -->
+    <section class="page-header py-5 bg-dark text-white text-center" style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('assets/img/hero-propos.jpg') center/cover;">
+        <div class="container py-5">
+            <h1 class="fw-bold text-uppercase">
+                <span class="text-primary">KRAFT :</span> L'histoire d'une obsession pour la robustesse
+            </h1>
+            <p class="lead text-white">Découvrez notre histoire et notre engagement envers la qualité.</p>
+        </div>
+    </section>
+
+    <!-- SECTION 2 : NOTRE HISTOIRE (SPLIT LAYOUT RÉPARÉ) -->
+    <section class="story-section py-5 bg-white">
+        <div class="container">
+            <div class="row g-4 align-items-center">
+                <div class="col-md-6">
+                    <img src="assets/img/mac.jpg" alt="Atelier historique KRAFT" class="img-fluid rounded shadow">
+                </div>
+                <div class="col-md-6">
+                    <h2 class="fw-bold mb-3 text-dark">DE L'ATELIER FAMILIAL À LA RÉFÉRENCE NATIONALE</h2>
+                    <div class="title-underline mb-4"></div>
+                    <p class="text-muted fs-5">Fondée en 1988 par deux frères ferronniers à Anderlecht, KRAFT a commencé par forger des outils sur mesure pour les artisans locaux avant de devenir la référence belge de l'outillage industriel.</p>
+                    <p class="text-muted">Aujourd'hui, nous conservons cette même exigence du terrain en concevant des équipements capables de résister aux chantiers les plus extrêmes.</p>
+                </div>
+            </div> <!-- CORRECTION : La div .row manquait à l'appel ici ! -->
+        </div>
+    </section>
+
+    <!-- SECTION 3 : NOS ENGAGEMENTS (VALEURS) -->
+    <section class="bg-light py-5 border-top border-bottom">
+        <div class="container">
+            <h2 class="fw-bold text-center text-dark mb-2">NOTRE ENGAGEMENT ENVERS LA QUALITÉ</h2>
+            <div class="title-underline mx-auto mb-4"></div>
+            <p class="lead text-center text-muted mb-5 max-w-600 mx-auto">Chez KRAFT, chaque outil est conçu pour durer. Nous sélectionnons rigoureusement nos matériaux et collaborons avec les meilleurs fabricants pour garantir une performance optimale sur tous les chantiers.</p>
+            
+            <div class="row g-4 text-center">
+                <div class="col-md-4">
+                    <div class="p-3">
+                        <i class="fa-solid fa-gear fa-3x mb-3 text-primary"></i>
+                        <h5 class="fw-bold text-dark">Innovation Continue</h5>
+                        <p class="text-muted">Nous investissons constamment dans la recherche et le développement pour offrir des outils à la pointe de la technologie.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-3">
+                        <i class="fa-solid fa-shield-halved fa-3x mb-3 text-primary"></i>
+                        <h5 class="fw-bold text-dark">Durabilité Garantie</h5>
+                        <p class="text-muted">Nos produits sont conçus pour résister aux conditions les plus difficiles, assurant une longévité exceptionnelle.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-3">
+                        <i class="fa-solid fa-handshake-simple fa-3x mb-3 text-primary"></i>
+                        <h5 class="fw-bold text-dark">Service Client Premium</h5>
+                        <p class="text-muted">Nous sommes fiers de notre service après-vente réactif et de notre support technique dédié aux professionnels.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-dark text-white">
+        <div class="container">
+            <h2 class="fw-bold text-center mb-2">LES CHIFFRES CLÉS</h2>
+            <div class="title-underline mx-auto mb-5"></div>
+            
+            <div class="row row-cols-2 row-cols-lg-5 g-4 justify-content-center text-center">
+                <div class="col">
+                    <div class="bg-card-dark p-4 rounded shadow-sm h-100">
+                        <h3 class="fw-bold text-primary display-5 mb-1">35+</h3>
+                        <p class="small  mb-0">Années d'Expérience</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="bg-card-dark p-4 rounded shadow-sm h-100">
+                        <h3 class="fw-bold text-primary display-5 mb-1">5000+</h3>
+                        <p class="small mb-0">Produits en Stock</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="bg-card-dark p-4 rounded shadow-sm h-100">
+                        <h3 class="fw-bold text-primary display-5 mb-1">+12K</h3>
+                        <p class="small mb-0">Références Pro</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="bg-card-dark p-4 rounded shadow-sm h-100">
+                        <h3 class="fw-bold text-primary display-5 mb-1">98%</h3>
+                        <p class="small mb-0">Satisfaction Client</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="bg-card-dark p-4 rounded shadow-sm h-100">
+                        <h3 class="fw-bold text-primary display-5 mb-1">24h</h3>
+                        <p class="small  mb-0">Livraison Belgique</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4B : TIMELINE / MOMENTS CLÉS -->
+    <section class="py-5 bg-white">
+        <div class="container">
+            <h2 class="fw-bold text-center text-dark mb-2">NOTRE PARCOURS EN <span class="text-primary">DATES</span></h2>
+            <div class="title-underline mx-auto mb-5"></div>
+            <div class="row g-0">
+                <div class="col-md-6 border-end border-2 pe-md-4 text-md-end">
+                    <div class="mb-5">
+                        <span class="badge bg-primary mb-2">1988</span>
+                        <h5 class="fw-bold text-dark">Naissance de KRAFT</h5>
+                        <p class="text-muted">Deux frères ferronniers fondent l'atelier à Anderlecht et commencent à forger des outils sur mesure pour les artisans locaux.</p>
+                    </div>
+                    <div class="mb-5">
+                        <span class="badge bg-primary mb-2">1999</span>
+                        <h5 class="fw-bold text-dark">Ouverture du premier dépôt</h5>
+                        <p class="text-muted">KRAFT ouvre son premier dépôt logistique en Belgique, permettant une distribution nationale en 48h.</p>
+                    </div>
+                    <div class="mb-5">
+                        <span class="badge bg-primary mb-2">2015</span>
+                        <h5 class="fw-bold text-dark">Certification TÜV</h5>
+                        <p class="text-muted">L'ensemble de la gamme électroportative obtient la certification TÜV, confirmant les plus hauts standards de sécurité européens.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 ps-md-4 pt-5 pt-md-0">
+                    <div class="mb-5 mt-5">
+                        <span class="badge bg-primary mb-2">2005</span>
+                        <h5 class="fw-bold text-dark">Lancement de la gamme Pro</h5>
+                        <p class="text-muted">KRAFT lance sa première gamme d'outillage professionnel, spécialement conçue pour les chantiers intensifs.</p>
+                    </div>
+                    <div class="mb-5">
+                        <span class="badge bg-primary mb-2">2010</span>
+                        <h5 class="fw-bold text-dark">12 000 références Pro</h5>
+                        <p class="text-muted">KRAFT atteint les 12 000 clients professionnels et étend son service de livraison express à toute la Belgique.</p>
+                    </div>
+                    <div class="mb-5">
+                        <span class="badge bg-primary mb-2">2024</span>
+                        <h5 class="fw-bold text-dark">Boutique en ligne lancée</h5>
+                        <p class="text-muted">Ouverture de la boutique KRAFT en ligne avec paiement différé pour les comptes Pro et livraison sur chantier.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4C : NOTRE ÉQUIPE -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="fw-bold text-center text-dark mb-2">L'ÉQUIPE <span class="text-primary">KRAFT</span></h2>
+            <div class="title-underline mx-auto mb-2"></div>
+            <p class="text-center text-muted mb-5">Des experts du terrain à votre service</p>
+            <div class="row g-4 justify-content-center">
+                <div class="col-sm-6 col-lg-3 text-center">
+                    <div class="card border-0 shadow-sm rounded-3 p-4 h-100">
+                        <div class="rounded-circle bg-primary d-flex align-items-center justify-content-center mx-auto mb-3" style="width:80px;height:80px;font-size:1.8rem;color:#fff;font-weight:bold;">MV</div>
+                        <h5 class="fw-bold text-dark mb-0">Miguel Dinou</h5>
+                        <small class="text-primary fw-semibold">Directeur Général</small>
+                        <p class="text-muted small mt-3">Ancien ferronnier, co-fondateur de KRAFT. Il supervise la stratégie produit et l'engagement qualité depuis 35 ans.</p>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-3 text-center">
+                    <div class="card border-0 shadow-sm rounded-3 p-4 h-100">
+                        <div class="rounded-circle bg-primary d-flex align-items-center justify-content-center mx-auto mb-3" style="width:80px;height:80px;font-size:1.8rem;color:#fff;font-weight:bold;">AL</div>
+                        <h5 class="fw-bold text-dark mb-0">Aline Lecomte</h5>
+                        <small class="text-primary fw-semibold">Responsable SAV</small>
+                        <p class="text-muted small mt-3">Spécialiste en outillage électroportatif, elle garantit que chaque demande de garantie est traitée en moins de 72h.</p>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-3 text-center">
+                    <div class="card border-0 shadow-sm rounded-3 p-4 h-100">
+                        <div class="rounded-circle bg-primary d-flex align-items-center justify-content-center mx-auto mb-3" style="width:80px;height:80px;font-size:1.8rem;color:#fff;font-weight:bold;">TR</div>
+                        <h5 class="fw-bold text-dark mb-0">Thomas Renard</h5>
+                        <small class="text-primary fw-semibold">Conseiller Technique Pro</small>
+                        <p class="text-muted small mt-3">Ancien chef de chantier de 15 ans d'expérience. Il aide chaque client à trouver l'outil parfaitement adapté à son métier.</p>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-3 text-center">
+                    <div class="card border-0 shadow-sm rounded-3 p-4 h-100">
+                        <div class="rounded-circle bg-primary d-flex align-items-center justify-content-center mx-auto mb-3" style="width:80px;height:80px;font-size:1.8rem;color:#fff;font-weight:bold;">NB</div>
+                        <h5 class="fw-bold text-dark mb-0">Nathalie Baert</h5>
+                        <small class="text-primary fw-semibold">Responsable Logistique</small>
+                        <p class="text-muted small mt-3">Elle coordonne les expéditions depuis le dépôt d'Anderlecht pour garantir la livraison en 24h partout en Belgique.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-white">
+        <div class="container">
+            <div class="card border-0 bg-light p-4 p-md-5 rounded-3 shadow-sm">
+                <div class="row align-items-center g-4">
+                    <div class="col-md-3 text-center">
+                        <img src="assets/img/tof.png" alt="Miguel Dinou" class="img-fluid rounded-circle shadow" style="width: 150px; height: 150px; object-fit: cover;">
+                    </div>
+                    <div class="col-md-9 text-center text-md-start">
+                        <blockquote class="blockquote mb-3">
+                            <p class="italic text-muted fs-5">"Chez KRAFT, on ne vend pas juste des outils. On fournit aux artisans et aux chefs de chantiers les moyens de bâtir l'avenir en toute sécurité et avec une précision absolue."</p>
+                        </blockquote>
+                        <h5 class="fw-bold text-dark mb-0">Miguel Dinou</h5>
+                        <small class="text-primary fw-semibold">Directeur Général - KRAFT Outillage SA</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+<footer class="main-footer pt-5 pb-3 bg-dark text-light">
+        <div class="container mt-4">
+        <div class="row g-4">
+            
+            <!-- Colonne 1 : À propos / Branding -->
+            <div class="col-lg-3 col-md-6">
+                <div class="footer-info">
+                    <img src="assets/img/Logo-KRAFT-white.svg" alt="KRAFT Outillage" class="footer-logo mb-3" height="40">
+                    <p>L'allié de confiance des professionnels du bâtiment et de l'industrie. Matériel robuste, service premium.</p>
+                    <div class="social-links mt-3">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Colonne 2 : Liens Rapides (Navigation) -->
+            <div class="col-lg-3 col-md-6">
+                <h5 class="footer-title fw-bold text-white mb-3">Navigation</h5>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="boutique.html">Tous nos produits</a></li>
+                    <li><a href="a-propos.html">À propos de nous</a></li>
+                    <li><a href="contact.html">Contacts</a></li>
+                </ul>
+            </div>
+
+            <!-- Colonne 3 : Support & Compte (Info Devoir) -->
+            <div class="col-lg-3 col-md-6">
+                <h5 class="footer-title fw-bold text-white mb-3">Service Client</h5>
+                <ul class="list-unstyled footer-links">
+                    <li><a href="compte.html">Mon Espace Pro</a></li>
+                    <li><a href="livraison.html">Suivi de livraison</a></li>
+                    <li><a href="sav.html">Garantie & SAV</a></li>
+                    <li><a href="contact.html">Formulaire de contact</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h5 class="footer-title fw-bold text-white mb-3">Dépôt Bruxelles</h5>
+                <ul class="list-unstyled footer-contact">
+                    <li><i class="fa-solid fa-location-dot me-2 text-primary"></i> Rue de l'Industrie 42, 1070 Anderlecht</li>
+                    <li><i class="fa-solid fa-phone me-2 text-primary"></i> +32 (0)2 555 01 90</li>
+                    <li><i class="fa-solid fa-envelope me-2 text-primary"></i> pro@kraft-outillage.be</li>
+                    <li class="mt-2"><i class="fa-solid fa-clock me-2 text-primary"></i> Lun - Ven : 7h00 - 17h00 (Dépôt Pro)</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <hr class="footer-hr my-4">
+
+        <div class="row align-items-center footer-bottom">
+            <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                <p class="mb-0 ">&copy; 2026 KRAFT Outillage SA. Tous droits réservés. <br class="d-block d-sm-none"> <a href="mentions.html">Mentions légales</a> | <a href="privacy.html">RGPD</a></p>
+            </div>
+            <div class="col-md-6 text-center text-md-end">
+                <div class="payment-methods">
+                    <i class="fa-brands fa-cc-visa mx-1" title="Visa"></i>
+                    <i class="fa-brands fa-cc-mastercard mx-1" title="Mastercard"></i>
+                    <span class="badge bg-dark border text-uppercase font-monospace px-2 py-1 align-middle" style="font-size: 0.65rem; letter-spacing: 0.5px;">Bancontact</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

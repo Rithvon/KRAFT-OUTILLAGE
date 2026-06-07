@@ -1,0 +1,97 @@
+$navbar-height-desktop: 85px;
+$navbar-height-mobile: 70px;
+.custom-navbar {
+    background-color: $kraft-anthracite !important;
+    border-bottom: 3px solid $kraft-orange;
+    padding: 0.8rem 0;
+
+    // Gestion des éléments de liste (espacement)
+    .nav-item {
+        margin: 0 15px;
+        &:first-child { margin-left: 0; }
+        &:last-child { margin-right: 0; }
+    }
+
+    // Style des liens
+    .nav-link {
+        color: $kraft-white !important;
+        font-weight: 500;
+        transition: 0.3s;
+        padding: 0.5rem 10px;
+        font-size: 1.1rem;
+        position: relative;
+
+        &:hover {
+            color: $kraft-orange !important;
+        }
+
+        // 2. État de la page actuelle (ACTIVE)
+        &.active {
+            color: $kraft-orange !important;
+            font-weight: 700;
+
+            &::after {
+                content: "";
+                position: absolute;
+                bottom: 0;
+                left: 10%;
+                width: 80%;
+                height: 3px;
+                background-color: $kraft-orange;
+                border-radius: 2px;
+            }
+        }
+    } // FIN de .nav-link
+
+    // Bouton mobile
+    .navbar-toggler {
+        border-color: $kraft-orange;
+        color: $kraft-orange;
+    }
+    .dropdown-menu {
+        background-color: $kraft-anthracite;
+        border: 2px solid $kraft-orange; // Rappel de ta couleur
+        border-radius: 8px;
+        margin-top: 15px; // Un peu d'air sous le menu
+
+        .dropdown-item {
+            color: $kraft-white;
+            padding: 10px 20px;
+            transition: 0.2s;
+
+            &:hover, &:focus {
+                background-color: $kraft-orange !important;
+                color: $kraft-white !important;
+                padding-left: 25px;
+            }
+        }
+
+        .dropdown-divider {
+            border-top: 1px solid rgba($kraft-white, 0.1);
+        }
+    }
+
+}
+.cart-icon {
+    font-size: 1.2rem;
+    position: relative;
+    .badge {
+        font-size: 0.6rem;
+    }
+}
+
+header + main,
+.custom-navbar + main,
+header + section {
+    // 1. Version Mobile par défaut
+    margin-top: $navbar-height-mobile;
+
+    // 2. Version Bureau (Tablettes et plus)
+    @media (min-width: 992px) {
+        margin-top: calc($navbar-height-desktop - 2px);
+}
+
+main > section:first-child {
+     scroll-margin-top: $navbar-height-desktop;
+}
+}

@@ -1,0 +1,86 @@
+// Variables de couleurs de ta charte KRAFT
+$kraft-orange: #ff6b00;
+$kraft-anthracite: #1a1a1a;
+.page-header-5 {
+    height: 300px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('../../assets/img/hero-contact.jpg') center center/cover;
+}
+
+.page-header {
+    h1 {
+        letter-spacing: 1px;
+    }
+}
+
+.contact-section {
+    background-color: #f9f9f9;
+
+    // La barre latérale sombre 
+    .contact-info-sidebar {
+        box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+
+        .icon-box {
+            width: 45px;
+            height: 45px;
+            background-color: rgba($kraft-orange, 0.15);
+            color: $kraft-orange;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .text-light-muted {
+            color: #b0b3b8;
+        }
+
+        .enlev-hours {
+            li {
+                margin-bottom: 12px;
+                padding-bottom: 12px;
+                border-bottom: 1px dashed rgba(255,255,255,0.08);
+                font-size: 0.95rem;
+
+                &:last-child {
+                    border-bottom: none;
+                }
+            }
+        }
+    }
+
+    // Le formulaire blanc épuré
+    .contact-form-wrapper {
+        .form-control, .form-select {
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+
+            &:focus {
+                border-color: $kraft-orange;
+                box-shadow: 0 0 0 0.25rem rgba($kraft-orange, 0.15);
+            }
+        }
+
+        .btn-primary {
+            transition: all 0.3s ease;
+
+            &:hover {
+                background-color: darken($kraft-orange, 10%);
+                border-color: darken($kraft-orange, 10%);
+                transform: translateY(-2px);
+            }
+        }
+    }
+}
+
+// Gestion de la carte en bas de page
+.map-section {
+    box-shadow: 0 -10px 30px rgba(0,0,0,0.05);
+    position: relative;
+    z-index: 1;
+}

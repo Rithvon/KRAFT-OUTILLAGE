@@ -1,0 +1,12 @@
+// 1. Variables de la charte KRAFT
+@import "variables";
+
+// 2. Composants personnalisés KRAFT
+//    Bootstrap est chargé via CDN dans chaque page HTML
+@import "navbar";
+@import "accueil";
+@import "contact";
+@import "footer";
+@import "a-propos";
+@import "panier";
+@import "gallery";

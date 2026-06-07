@@ -1,0 +1,66 @@
+.table {
+    thead.bg-dark {
+        background-color: $kraft-anthracite !important;
+    }
+
+    tbody tr {
+        transition: background-color 0.2s ease;
+        &:hover {
+            background-color: rgba($kraft-orange, 0.02);
+        }
+    }
+}
+.input-group {
+    .btn-outline-secondary {
+        border-color: #dee2e6;
+        &:hover {
+            background-color: $kraft-orange;
+            color: white;
+            border-color: $kraft-orange;
+        }
+    }
+}
+
+.btn-primary {
+    background-color: $kraft-orange;
+    border-color: $kraft-orange;
+    transition: all 0.3s ease;
+
+    &:hover {
+        background-color: darken($kraft-orange, 10%);
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba($kraft-orange, 0.3);
+    }
+}
+
+.sticky-top {
+    z-index: 5; // Moins que la navbar
+}
+.kraft-toast {
+    background-color: $kraft-anthracite;
+    color: $kraft-white;
+    border-left: 4px solid $kraft-orange;
+    padding: 12px 18px;
+    border-radius: 8px;
+    margin-top: 10px;
+    font-size: 0.9rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    animation: glisserDroite 0.3s ease;
+    min-width: 280px;
+}
+
+@keyframes glisserDroite {
+    from { transform: translateX(100px); opacity: 0; }
+    to   { transform: translateX(0);     opacity: 1; }
+}
+
+.page-panier-entete {
+    background: linear-gradient(135deg, $kraft-anthracite 0%, darken($kraft-anthracite, 8%) 100%);
+    padding: 100px 0 40px;
+}
+
+#bouton-vider:disabled,
+#bouton-acheter:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
